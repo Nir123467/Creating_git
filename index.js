@@ -1,2 +1,2 @@
-console.log('Hello,Git_bug_fix');
+console.log('Hello,Git_buggyad');
 
