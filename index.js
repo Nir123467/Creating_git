@@ -1,2 +1,4 @@
-console.log('Hello,Git_buggyad');
+console.log('Hello,Git_Niru');
+
+//this is niru code
 
